@@ -7,7 +7,7 @@ This archive is meant to be pushed to GitHub as-is: **training code + HPOP ephem
 ## Requirements
 
 - Python 3.11
-- PyTorch 2.4.x with CUDA 12.4 (H100 / sm_90). CPU can load data and run tiny tests; full training needs a GPU.
+- PyTorch 2.4.x with CUDA 12.4. CPU can load data and run tiny tests; full training needs a GPU.
 - See `requirements.txt` and `environment.yml`.
 
 ```bash
@@ -119,10 +119,5 @@ python experiment/tsipn_suite/scripts/train_uncertainty.py \
   --dataset stk5s_20240510_d1 --nodes 163 --batch-size 16 --gpu 0
 ```
 
-ACP helpers (two-GPU queues): `scripts/acp_quick.sh`, `scripts/acp_run_all.sh`.
 
-## Not included
 
-Checkpoints and logged metrics are omitted on purpose. Re-run the commands above to reproduce. After training, `dump_calibration_and_attn.py` and `run_conjunction_pc.py` rebuild calibration / attention / Pc from the new `results/` tree.
-
-`*_meta.json` records `frame: J2000`. Residuals and errors are computed in that pickle frame with no extra transform.
