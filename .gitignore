@@ -1,0 +1,19 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+.DS_Store
+
+# training outputs
+experiment/tsipn_suite/results/
+experiment/tsipn_suite/logs/
+*.pth
+*.pt
+train_state.pth
+
+# local archives
+*.zip
+*.tar
+*.tar.gz

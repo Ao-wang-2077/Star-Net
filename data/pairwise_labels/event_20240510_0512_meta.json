@@ -1,0 +1,38 @@
+{
+  "event_id": "20240510_0512",
+  "labels_csv": "None",
+  "ephemeris_meta": "/home/home1/student/aowang/GCNLSTM/data/stk_hpop_5s_prepared/event_20240510_0512_meta.json",
+  "seq_len": 24,
+  "pred_len": 12,
+  "step_s": 5.0,
+  "label_gap": 2,
+  "pc_threshold": 1e-05,
+  "origin_mode": "last_input",
+  "horizon_mode": "from_origin",
+  "event_pick": "closest",
+  "pair_mode": "labeled",
+  "reject_day_gap": true,
+  "stats": {
+    "n_samples": 8462,
+    "n_pairs": 134,
+    "n_hits": 11532,
+    "hit_rate": 0.010170137259812966,
+    "positive_rate": 0.0002645717289233342,
+    "split_counts": {
+      "train": 5112,
+      "valid": 1656,
+      "test": 1694
+    }
+  },
+  "fields": {
+    "tau_ref_s": "seconds from forecast origin to STK TCA",
+    "d_min_ref_m": "STK min_range_ref_m (meters)",
+    "pc_ref": "STK pc_ref_analytic",
+    "y_scr": "uint8, 1 if pc_ref >= 1e-05",
+    "has_event": "True if conjunction TCA falls inside forecast horizon"
+  },
+  "n_times": 8643,
+  "t0": "2024-05-10 04:00:00+00:00",
+  "t1": "2024-05-10 16:00:10+00:00",
+  "segment_len": 2881
+}

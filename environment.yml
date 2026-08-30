@@ -1,0 +1,16 @@
+name: starnet
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - pytorch=2.4.1
+  - pytorch-cuda=12.4
+  - numpy=1.26.4
+  - scipy=1.13.1
+  - pandas=2.2.3
+  - scikit-learn=1.5.2
+  - matplotlib=3.9.2
+  - pip

@@ -1,0 +1,27 @@
+{
+  "event": "20240510_0512",
+  "hbr_m": 5.0,
+  "d_screen_km": 25.0,
+  "sigmas_km_kms": [
+    0.1,
+    0.5,
+    0.1,
+    0.0001,
+    0.0005,
+    0.0001
+  ],
+  "advcat_tcn_m": [
+    500.0,
+    100.0,
+    100.0
+  ],
+  "advcat_class": "Fixed",
+  "configs": {
+    "hbr": "HBR_NOMINAL_V1",
+    "cov": "COV_NOMINAL_V1",
+    "hpop": "HPOP_NOMINAL_V1",
+    "advcat": "ADVCAT_FIXED_TCN_V1"
+  },
+  "mode": "full",
+  "time": "2026-08-11T19:44:41"
+}

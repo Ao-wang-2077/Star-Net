@@ -1,0 +1,11 @@
+# STAR-Net Python dependencies (pip).
+# Install PyTorch yourself so the CUDA wheel matches the machine:
+#   pip install torch==2.4.1 --index-url https://download.pytorch.org/whl/cu124
+#
+# The Docker image pytorch/pytorch:2.4.1-cuda12.4-cudnn9-runtime already has torch.
+
+numpy==1.26.4
+scipy==1.13.1
+pandas==2.2.3
+scikit-learn==1.5.2
+matplotlib==3.9.2
